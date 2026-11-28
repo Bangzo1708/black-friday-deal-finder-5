@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="42 real Black Friday and Cyber Monday deals, each checked 28 Nov 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY &middot; 27&ndash;30 NOV 2026</p>
+    <h1>Deal<span>Hound</span></h1>
+    <p class="tagline">Real deals only. Every price checked today at its store — with an honest verdict on whether it is actually a deal.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="toolbar" aria-label="Find deals">
+    <input id="search" type="search" placeholder="Search a product, store or category&hellip;" aria-label="Search deals" autocomplete="off">
+    <div class="selects">
+      <label>Store
+        <select id="store" aria-label="Filter by store"></select>
+      </label>
+      <label>Min. discount
+        <select id="min" aria-label="Minimum discount">
+          <option value="0">Any discount</option>
+          <option value="15">15% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort" aria-label="Sort deals">
+          <option value="pct">Biggest % off</option>
+          <option value="save">Biggest $ saving</option>
+          <option value="low">Lowest price</option>
+          <option value="high">Highest price</option>
+          <option value="az">Name A&ndash;Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section class="grid" id="grid" aria-label="Deals"></section>
+
+  <section class="how">
+    <h2>How a deal earns its verdict</h2>
+    <ul>
+      <li><span class="verdict verdict-real">REAL DEAL</span> Half price or more, or 30%+ off at the lowest price tracked.</li>
+      <li><span class="verdict verdict-strong">STRONG DEAL</span> 30&ndash;49% off the usual price.</li>
+      <li><span class="verdict verdict-decent">DECENT DEAL</span> 15&ndash;29% off — a real saving, not a blowout.</li>
+      <li><span class="verdict verdict-thin">THIN DISCOUNT</span> Under 15% off — barely below usual. Think twice.</li>
+    </ul>
+    <p>Every discount is computed from the two prices shown, so the maths always adds up. A deal that appears at two stores shows the other price in its detail view, so you can see which store is cheaper.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p id="checked-line"></p>
+  <p>DealHound is an independent deal finder and is not affiliated with Amazon, Best Buy, Walmart or Target. Store names are used only to say where a deal is sold.</p>
+</footer>
+
+<div class="modal" id="modal" hidden></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
